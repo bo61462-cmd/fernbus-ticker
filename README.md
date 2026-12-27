@@ -32,7 +32,7 @@ Frankfurt, Berlin, München, Hamburg, Köln, Stuttgart, Düsseldorf, Hannover, L
 
 ## ℹ️ Inoffiziell
 
-Dieses Projekt ist **inoffiziell** und steht in keiner Verbindung zu Flix SE, FlixBus oder FlixTrain. Alle Angaben ohne Gewähr, Quelle der Live-Daten: Transitous/MOTIS (offene Echtzeitdaten). Maßgeblich sind immer die Angaben des Betreibers.
+Dieses Projekt ist **inoffiziell** und steht in keiner Verbindung zu Flix SE, FlixBus oder FlixTrain. Alle Angaben ohne Gewähr, Quelle der Live-Daten: Transitous/MOTIS (offene Echtzeitdaten). Maßgeblich sind immer die Angaben des Betreibers: [FlixBus offiziell](https://www.flixbus.de) · [FlixTrain offiziell](https://www.flixtrain.de)
 
 ---
 
