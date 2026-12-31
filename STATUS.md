@@ -1,10 +1,10 @@
 # Fernbus-Ticker – FlixBus Verspätungen und Ausfälle heute
 
-**Stand: 30.12.2026, 07:24 Uhr (Europe/Berlin)** · geprüfte ZOBs: 29 von 29 · Fahrten mit Live-Update in dieser Prüfung: 8
+**Stand: 31.12.2026, 07:24 Uhr (Europe/Berlin)** · geprüfte ZOBs: 29 von 29 · Fahrten mit Live-Update in dieser Prüfung: 8
 
 Aufgeführt werden nur Live-Verspätungen über 30 Minuten sowie Ausfälle und Teilausfälle an den beobachteten ZOBs in Deutschland, Österreich und der Schweiz. Fahrten ohne Live-Update können hier nicht als verspätet erscheinen.
 
-⚠️ **Hinweis zur Abdeckung:** Aktuell nur 6 von 29 ZOBs mit Echtzeit abrufbar – die Angaben können unvollständig sein. Keine Meldung hier ist keine Entwarnung.
+⚠️ **Hinweis zur Abdeckung:** Aktuell nur 7 von 29 ZOBs mit Echtzeit abrufbar – die Angaben können unvollständig sein. Keine Meldung hier ist keine Entwarnung.
 
 ## ❌ Ausfälle (komplett)
 
@@ -16,7 +16,7 @@ Keine gemeldet zum Stand oben.
 
 ## 🕐 Verspätungen über 30 Minuten
 
-- 🚌 **FlixBus N870** · Prague (Central Bus Station Florenc) → London Victoria Coach Station · ZOB: Nuremberg central bus station (Willy-Brandt-Platz) · Planzeit: 30.12.2026, 13:20 Uhr · **+180 Min. Verspätung**
+- 🚌 **FlixBus N90** · Paris (Bercy Seine) → Frankfurt central train station · ZOB: Mainz central train station (exit West) · Planzeit: 31.12.2026, 06:45 Uhr · **+34 Min. Verspätung**
 
 ---
 
